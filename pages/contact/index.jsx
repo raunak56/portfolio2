@@ -2,31 +2,39 @@ import { motion } from "framer-motion";
 import { BsArrowRight } from "react-icons/bs";
 
 import { fadeIn } from "../../variants";
-import { useState } from "react";
+import { useState, useRef } from "react";
+import emailjs from "@emailjs/browser";
 
 const Contact = () => {
   const [isLoading, setIsLoading] = useState(false);
+  const form = useRef();
 
   const handleSubmit = (event) => {
     event.preventDefault();
     setIsLoading(true);
 
-    const myForm = event.target;
-    const formData = new FormData(myForm);
+    const serviceID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
+    const templateID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
+    const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY;
 
-    fetch("/__forms.html", {
-      method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: new URLSearchParams(formData).toString(),
-    })
-      .then((res) => {
-        if (res.status === 200) {
-          alert("Thank you. I will get back to you ASAP.");
-        } else {
-          console.log(res);
+    if (!serviceID || serviceID === "your_service_id") {
+      alert("Please configure your EmailJS credentials in .env.local");
+      setIsLoading(false);
+      return;
+    }
+
+    emailjs
+      .sendForm(serviceID, templateID, form.current, publicKey)
+      .then(
+        () => {
+          alert("Thank you! Your message has been sent, and you should receive a welcome email shortly.");
+          form.current.reset();
+        },
+        (error) => {
+          console.log("FAILED...", error.text);
+          alert("Something went wrong. Please try again later.");
         }
-      })
-      .catch((error) => console.log(error))
+      )
       .finally(() => setIsLoading(false));
   };
 
@@ -48,6 +56,7 @@ const Contact = () => {
 
           {/* form */}
           <motion.form
+            ref={form}
             variants={fadeIn("up", 0.4)}
             initial="hidden"
             animate="show"

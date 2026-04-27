@@ -9,25 +9,17 @@ import "swiper/css/pagination";
 
 const testimonialData = [
   {
-    image: "/t-avt-1.png",
-    name: "Anne Smith",
-    position: "Customer",
+    image: "/nexgrid-logo.png",
+    name: "Nexgrid Electrical",
+    position: "Client",
+    link: "https://www.nexgridelectrical.com",
     message:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum expedita odit beatae, cupiditate saepe quam officia aut placeat quas neque!",
-  },
-  {
-    image: "/t-avt-2.png",
-    name: "Jane Doe",
-    position: "Customer",
-    message:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum expedita odit beatae, cupiditate saepe quam officia aut placeat quas neque!",
-  },
-  {
-    image: "/t-avt-3.png",
-    name: "Jhon Doe",
-    position: "Customer",
-    message:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum expedita odit beatae, cupiditate saepe quam officia aut placeat quas neque!",
+      "Raunak delivered a clean, modern, and highly responsive website that perfectly represents our business. The user interface is intuitive, and the overall experience exceeded our expectations. He also handled SEO optimization and set up our Google Business presence, which has significantly improved our online visibility. Highly recommended for professional web development and digital solutions.",
+    highlights: [
+      "📈 Improved search visibility",
+      "🌍 Increased online reach",
+      "⚡ Fast-loading optimized website",
+    ],
   },
 ];
 
@@ -63,6 +55,14 @@ const TestimonialSlider = () => {
                 {/* position */}
                 <div className="text-[12px] uppercase font-extralight tracking-widest">
                   {person.position}
+                  {person.link && (
+                    <span>
+                      {" - "}
+                      <a href={person.link} target="_blank" rel="noopener noreferrer" className="lowercase hover:text-accent transition-all duration-300">
+                        {person.link.replace("https://", "")}
+                      </a>
+                    </span>
+                  )}
                 </div>
               </div>
             </div>
@@ -80,6 +80,13 @@ const TestimonialSlider = () => {
               {/* message */}
               <div className="xl:text-lg text-center md:text-left">
                 {person.message}
+                {person.highlights && (
+                  <div className="mt-6 flex flex-col md:flex-row gap-x-6 gap-y-2 text-sm xl:text-base font-medium text-accent justify-center md:justify-start">
+                    {person.highlights.map((highlight, index) => (
+                      <span key={index}>{highlight}</span>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
           </div>

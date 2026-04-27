@@ -18,10 +18,10 @@ const Home = () => {
             initial="hidden"
             animate="show"
             exit="hidden"
-            className="h1"
+            className="h1 text-4xl xl:text-6xl"
           >
-            Transforming Ideas <br /> Into{" "}
-            <span className="text-accent">Digital Reality</span>
+            Full Stack Developer <br /> AI Enthusiast |{" "}
+            <span className="text-accent">Building Real-World Solutions</span>
           </motion.h1>
 
           {/* subtitle */}
@@ -32,24 +32,27 @@ const Home = () => {
             exit="hidden"
             className="max-w-sm xl:max-w-xl mx-auto xl:mx-0 mb-10 xl:mb-16"
           >
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptate,
-            exercitationem harum, quia nulla temporibus deleniti libero veniam
-            vero beatae numquam ducimus illum ab similique ipsam tempore fugit
-            quod laudantium debitis.
+            I build scalable web apps and AI-powered systems that solve real-world problems.
           </motion.p>
 
           {/* btn */}
-          <div className="flex justify-center xl:hidden relative">
+          <div className="flex flex-col items-center gap-y-4 xl:hidden relative">
             <ProjectsBtn />
+            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="border border-white/50 rounded-full px-8 py-3 uppercase tracking-widest text-sm hover:bg-white hover:text-primary transition-all duration-300">
+              View Resume
+            </a>
           </div>
           <motion.div
             variants={fadeIn("down", 0.4)}
             initial="hidden"
             animate="show"
             exit="hidden"
-            className="hidden xl:flex"
+            className="hidden xl:flex items-center gap-x-8"
           >
             <ProjectsBtn />
+            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="border border-white/50 rounded-full px-8 py-3 uppercase tracking-widest text-sm hover:bg-white hover:text-primary transition-all duration-300 z-50">
+              View Resume
+            </a>
           </motion.div>
         </div>
       </div>

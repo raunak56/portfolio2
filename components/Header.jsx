@@ -8,15 +8,11 @@ const Header = () => {
     <header className="absolute z-30 w-full items-center px-16 xl-px-0 xl:h-[90px]">
       <div className="container mx-auto">
         <div className="flex flex-col lg:flex-row justify-between items-center gap-y-6 py-8">
-          {/* logo */}
+          {/* logo text */}
           <Link href="/">
-            <Image
-              src="/logo.svg"
-              alt="logo"
-              width={220}
-              height={48}
-              priority
-            />
+            <h1 className="text-3xl font-bold tracking-widest text-white hover:text-accent transition-all duration-300">
+              RAUNAK <span className="font-light text-white/70">PRASAD</span>
+            </h1>
           </Link>
 
           {/* socials */}

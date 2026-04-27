@@ -15,29 +15,29 @@ import "swiper/css/pagination";
 
 const serviceData = [
   {
-    Icon: RxCrop,
-    title: "Branding",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-  },
-  {
-    Icon: RxPencil2,
-    title: "Design",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-  },
-  {
     Icon: RxDesktop,
-    title: "Development",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-  },
-  {
-    Icon: RxReader,
-    title: "Copywriting",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    title: "Full Stack Web Dev",
+    description: "Scalable, responsive web apps with React, Node.js & Firebase.",
   },
   {
     Icon: RxRocket,
-    title: "SEO",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    title: "AI & Computer Vision",
+    description: "Intelligent systems for gesture recognition & real-time processing.",
+  },
+  {
+    Icon: RxCrop,
+    title: "Smart Automation",
+    description: "Smart solutions to reduce manual effort and improve efficiency.",
+  },
+  {
+    Icon: RxReader,
+    title: "Custom Software",
+    description: "Transforming ideas into fully functional scalable digital products.",
+  },
+  {
+    Icon: RxPencil2,
+    title: "UI/UX & Frontend",
+    description: "Clean, modern, and user-friendly component-based interfaces.",
   },
 ];
 

@@ -19,17 +19,17 @@ const Layout = ({ children }) => {
     >
       {/* metadata */}
       <Head>
-        <title>Ethan Smith | Portfolio</title>
+        <title>Raunak Prasad | Portfolio</title>
         <meta
           name="description"
-          content="Ethan Smith is a Full-stack web developer with 10+ years of experience."
+          content="Raunak Prasad is a Full Stack Developer and AI Enthusiast building real-world solutions."
         />
         <meta
           name="keywords"
           content="react, next, nextjs, html, css, javascript, js, modern-ui, modern-ux, portfolio, framer-motion, 3d-website, particle-effect"
         />
-        <meta name="author" content="Sanidhya Kumar Verma" />
-        <meta name="theme-color" content="#f13024" />
+        <meta name="author" content="Raunak Prasad" />
+        <meta name="theme-color" content="#e838cc" />
       </Head>
 
       <TopLeftImg />

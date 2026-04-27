@@ -1,44 +1,32 @@
 import Link from "next/link";
 
 import {
-  RiYoutubeLine,
-  RiInstagramLine,
-  RiFacebookLine,
-  RiDribbbleLine,
   RiGithubLine,
-  RiPinterestLine,
+  RiLinkedinLine,
+  RiMailLine,
+  RiPhoneLine,
 } from "react-icons/ri";
 
 export const socialData = [
   {
-    name: "YouTube",
-    link: "https://youtube.com",
-    Icon: RiYoutubeLine,
-  },
-  {
-    name: "Instagram",
-    link: "https://instagram.com",
-    Icon: RiInstagramLine,
-  },
-  {
-    name: "Facebook",
-    link: "https://facebook.com",
-    Icon: RiFacebookLine,
-  },
-  {
-    name: "Dribbble",
-    link: "https://dribbble.com",
-    Icon: RiDribbbleLine,
-  },
-  {
-    name: "Pinterest",
-    link: "https://pinterest.com",
-    Icon: RiPinterestLine,
-  },
-  {
     name: "Github",
-    link: "https://github.com/sanidhyy/modern-portfolio",
+    link: "https://github.com/raunak56",
     Icon: RiGithubLine,
+  },
+  {
+    name: "LinkedIn",
+    link: "https://www.linkedin.com/in/raunak-kumar-b718412b5",
+    Icon: RiLinkedinLine,
+  },
+  {
+    name: "Email",
+    link: "mailto:raunak1000ku@gmail.com",
+    Icon: RiMailLine,
+  },
+  {
+    name: "Phone",
+    link: "tel:+919064073956",
+    Icon: RiPhoneLine,
   },
 ];
 

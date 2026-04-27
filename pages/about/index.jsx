@@ -8,51 +8,59 @@ import {
   FaJs,
   FaReact,
   FaWordpress,
+  FaNodeJs,
+  FaPython,
+  FaGitAlt,
+  FaLock,
 } from "react-icons/fa";
 import {
   SiAdobephotoshop,
   SiAdobexd,
   SiFramer,
   SiNextdotjs,
+  SiTailwindcss,
+  SiFastapi,
+  SiFirebase,
+  SiSupabase,
+  SiMongodb,
+  SiOpencv,
+  SiTensorflow,
+  SiPostman,
+  SiGoogle,
 } from "react-icons/si";
 
 import Avatar from "../../components/Avatar";
 import Circles from "../../components/Circles";
 import { fadeIn } from "../../variants";
 
-//  data
 export const aboutData = [
   {
     title: "skills",
     info: [
       {
-        title: "Web Development",
-        icons: [
-          FaHtml5,
-          FaCss3,
-          FaJs,
-          FaReact,
-          SiNextdotjs,
-          SiFramer,
-          FaWordpress,
-        ],
+        title: "Frontend",
+        stage: "React, Tailwind CSS, HTML, CSS, JavaScript",
+        icons: [FaHtml5, FaCss3, FaJs, FaReact, SiTailwindcss, SiNextdotjs],
       },
       {
-        title: "UI/UX Design",
-        icons: [FaFigma, SiAdobexd, SiAdobephotoshop],
-      },
-    ],
-  },
-  {
-    title: "awards",
-    info: [
-      {
-        title: "Webby Awards - Honoree",
-        stage: "2011 - 2012",
+        title: "Backend",
+        stage: "Node.js, Python, FastAPI",
+        icons: [FaNodeJs, FaPython, SiFastapi],
       },
       {
-        title: "Adobe Design Achievement Awards - Finalist",
-        stage: "2009 - 2010",
+        title: "Database",
+        stage: "Firebase, Supabase, MongoDB",
+        icons: [SiFirebase, SiSupabase, SiMongodb],
+      },
+      {
+        title: "AI/ML",
+        stage: "OpenCV, MediaPipe, TensorFlow",
+        icons: [SiOpencv, SiGoogle, SiTensorflow],
+      },
+      {
+        title: "Core Concepts",
+        stage: "Data Structures, System Design, REST APIs, Auth",
+        icons: [FaGitAlt, SiPostman, FaLock],
       },
     ],
   },
@@ -60,33 +68,50 @@ export const aboutData = [
     title: "experience",
     info: [
       {
-        title: "UX/UI Designer - XYZ Company",
-        stage: "2012 - 2023",
+        title: "AI Developer (Hackathon Project)",
+        stage: "Built predictive maintenance system & anomaly detection",
       },
       {
-        title: "Web Developer - ABC Agency",
-        stage: "2010 - 2012",
+        title: "Full-Stack Developer (Client Project)",
+        stage: "Developed a comprehensive Clinic Management System",
       },
       {
-        title: "Intern - DEF Corporation",
-        stage: "2008 - 2010",
+        title: "Personal Projects",
+        stage: "Gesture-controlled interfaces, web platforms",
       },
     ],
   },
   {
-    title: "credentials",
+    title: "education",
     info: [
       {
-        title: "Web Development - ABC University, LA, CA",
-        stage: "2011",
+        title: "Indus University",
+        stage: "B.Tech",
+      },
+    ],
+  },
+  {
+    title: "achievements",
+    info: [
+      {
+        title: "Smart India Hackathon (SIH)",
+        stage: "Built Alloc8AI - AI-based internship recommendations",
       },
       {
-        title: "Computer Science Diploma - AV Technical Institute",
-        stage: "2009",
+        title: "Decodex Hackathon",
+        stage: "Innovative problem-solving and rapid prototyping",
       },
       {
-        title: "Certified Graphic Designer - ABC Institute, Los Angeles, CA",
-        stage: "2006",
+        title: "Scaler Ascent Hackathon",
+        stage: "Competitive coding and scalable dev challenge",
+      },
+      {
+        title: "Oracle Cloud AI Foundations",
+        stage: "Certified Associate - Foundational AI, ML & Cloud",
+      },
+      {
+        title: "Competitive Exams",
+        stage: "CDS prep (Discipline & analytical thinking)",
       },
     ],
   },
@@ -120,18 +145,15 @@ const About = () => {
             exit="hidden"
             className="h2"
           >
-            Captivating <span className="text-accent">stories</span> birth
-            magnificent designs.
+            Solving problems with <span className="text-accent">code</span> and AI.
           </motion.h2>
           <motion.p
             variants={fadeIn("right", 0.4)}
             initial="hidden"
             animate="show"
-            className="max-w-[500px] mx-auto xl:mx-0 mb-6 xl:mb-12 px-2 xl:px-0"
+            className="max-w-[500px] mx-auto xl:mx-0 mb-6 xl:mb-12 px-2 xl:px-0 text-sm xl:text-base"
           >
-            10 years ago, I begin freelancing as a developer. Since then, I've
-            done remote work for agencies, consulted for startups, and
-            collabrated on digital products for business and consumer use.
+            I’m a Full Stack Developer based in Ahmedabad with a strong interest in AI-driven applications and real-world problem solving. I’ve worked on projects like predictive maintenance systems, gesture-controlled interfaces, and full-stack web platforms. My focus is on building efficient, scalable, and user-friendly solutions using modern technologies. Currently, I’m exploring AI, system design, and backend architecture while preparing for competitive technical roles.
           </motion.p>
 
           {/* counters */}
@@ -145,40 +167,40 @@ const About = () => {
               {/* experience */}
               <div className="relative flex-1 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={10} duration={5} />
+                  <CountUp start={0} end={3} duration={5} />+
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">
-                  Years of experience.
-                </div>
-              </div>
-
-              {/* clients */}
-              <div className="relative flex-1 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
-                <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={250} duration={5} />
-                </div>
-                <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">
-                  Satisfied clients.
+                  Years of coding.
                 </div>
               </div>
 
               {/* projects */}
               <div className="relative flex-1 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={650} duration={5} />
+                  <CountUp start={0} end={15} duration={5} />+
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">
-                  Finished projects.
+                  Projects built.
                 </div>
               </div>
 
-              {/* awards */}
-              <div className="relative flex-1">
+              {/* hackathons */}
+              <div className="relative flex-1 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={8} duration={5} />
+                  <CountUp start={0} end={5} duration={5} />+
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">
-                  Winning awards.
+                  Hackathons.
+                </div>
+              </div>
+
+              {/* tools */}
+              <div className="relative flex-1">
+                <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
+                  <CountUp start={0} end={20} duration={5} />+
+                </div>
+                <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">
+                  Technologies learned.
                 </div>
               </div>
             </div>

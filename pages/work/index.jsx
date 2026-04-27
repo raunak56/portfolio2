@@ -1,13 +1,16 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
 
 import Bulb from "../../components/Bulb";
 import Circles from "../../components/Circles";
 import WorkSlider from "../../components/WorkSlider";
+import FeaturedProject from "../../components/FeaturedProject";
 import { fadeIn } from "../../variants";
 
 const Work = () => {
+  const [showFeatured, setShowFeatured] = useState(false);
   return (
-    <div className="h-full bg-primary/30 py-36 flex items-center">
+    <div className="min-h-screen bg-primary/30 py-36 flex items-center overflow-y-auto scrollbar-thin scrollbar-thumb-accent scrollbar-track-white/10">
       <Circles />
       <div className="container mx-auto">
         <div className="flex flex-col xl:flex-row gap-x-8">
@@ -27,11 +30,20 @@ const Work = () => {
               initial="hidden"
               animate="show"
               exit="hidden"
-              className="mb-4 max-w-[400px] mx-auto lg:mx-0"
+              className="mb-4 max-w-[400px] mx-auto lg:mx-0 text-sm xl:text-base"
             >
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur
-              tempora eligendi, quisquam tempore sint reiciendis.
+              Here are some of the real-world solutions I've built, ranging from AI-driven predictive systems to full-stack platforms and gesture-controlled interfaces.
             </motion.p>
+            <motion.button
+              variants={fadeIn("up", 0.6)}
+              initial="hidden"
+              animate="show"
+              exit="hidden"
+              onClick={() => setShowFeatured(true)}
+              className="w-max border border-accent rounded-full px-6 py-2 text-sm font-semibold text-accent hover:bg-accent hover:text-primary transition-all duration-300"
+            >
+              🚦 Research Details
+            </motion.button>
           </div>
 
           {/* slider */}
@@ -45,6 +57,8 @@ const Work = () => {
             <WorkSlider />
           </motion.div>
         </div>
+        {/* Featured Project Modal */}
+        <FeaturedProject isOpen={showFeatured} onClose={() => setShowFeatured(false)} />
       </div>
       <Bulb />
     </div>
